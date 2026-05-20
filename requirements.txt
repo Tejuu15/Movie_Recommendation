@@ -1,0 +1,19 @@
+# ===========================
+# Movie Recommendation System - Dependencies
+# ===========================
+# Install all required packages using: pip install -r requirements.txt
+
+# Core Data Processing
+pandas>=1.3.0          # Data manipulation and CSV reading
+numpy>=1.21.0          # Numerical computing
+
+# Web Framework
+streamlit>=1.28.0      # Streamlit web app framework for ML applications
+
+# Machine Learning & Recommendation
+scikit-learn>=1.0.0    # ML algorithms (TF-IDF vectorizer, cosine similarity)
+joblib>=1.1.0          # Save/load trained models (pickle alternative)
+
+# Optional (for enhanced features)
+# plotly>=5.0.0        # Interactive visualizations
+# matplotlib>=3.3.0    # Static plotting
