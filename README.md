@@ -33,14 +33,14 @@ movie-recommendation-system/
 │
 ├── app.py                    # Main Streamlit application
 ├── movie_recommendation.ipynb # Jupyter notebook with model training
-├── svd_model.pkl            # Pre-trained SVD collaborative filtering model
-├── cosine_sim.pkl           # Cosine similarity matrix (if needed)
-├── movie_indices.pkl        # Movie indices mapping (if needed)
-├── movies_cleaned.csv       # Cleaned movie dataset
-├── movies_final.csv         # Final processed movies data
-├── ratings_cleaned.csv      # Cleaned user ratings dataset
-├── requirements.txt         # Python dependencies
-└── README.md               # This file
+├── svd_model.pkl             # Pre-trained SVD collaborative filtering model
+├── cosine_sim.pkl            # Cosine similarity matrix (if needed)
+├── movie_indices.pkl         # Movie indices mapping (if needed)
+├── movies_cleaned.csv        # Cleaned movie dataset
+├── movies_final.csv          # Final processed movies data
+├── ratings_cleaned.csv       # Cleaned user ratings dataset
+├── requirements.txt          # Python dependencies
+└── README.md                 # This file
 ```
 
 ---
@@ -200,8 +200,9 @@ Output: Top recommendations blending both approaches
 1. **Data Loading** (Cached):
 
    ```python
-   - Movies dataset: movie IDs, titles, genres, year
-   - Ratings dataset: user IDs, movie IDs, ratings, timestamps
+   # Example datasets loaded
+   # Movies dataset: movie IDs, titles, genres, year
+   # Ratings dataset: user IDs, movie IDs, ratings, timestamps
    ```
 
 2. **Data Processing**:
@@ -257,7 +258,7 @@ Output: Top recommendations blending both approaches
 
 ### Modify Number of Recommendations
 
-Edit in `app.py` (line ~290):
+Edit in `app.py` (around line 290):
 
 ```python
 n_recommendations = st.slider(
@@ -282,7 +283,7 @@ svd_model = SVD(
 
 ### Change Hybrid Weighting
 
-In `hybrid_recommendations()` function, adjust weights:
+In the `hybrid_recommendations()` function, adjust weights:
 
 ```python
 hybrid_movies = (
@@ -354,6 +355,3 @@ For issues or questions:
 ---
 
 **Happy movie watching! 🎬🍿**
-#   M o v i e _ R e c o m m e n d a t i o n  
- #   M o v i e _ R e c o m m e n d a t i o n  
- 
